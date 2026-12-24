@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">CKK Git 提交说明生成配置界面</title>
+  <desc id="desc">展示 Agent 与模型选择弹窗，以及源代码管理中的生成提交信息入口。</desc>
+  <defs>
+    <linearGradient id="win" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#151c26"/>
+      <stop offset="1" stop-color="#0d1219"/>
+    </linearGradient>
+  </defs>
+  <rect x="18" y="18" width="1164" height="724" rx="20" fill="url(#win)" stroke="#2a3544" stroke-width="1.5"/>
+  <rect x="18" y="18" width="1164" height="48" rx="20" fill="#18212c"/>
+  <rect x="18" y="54" width="1164" height="12" fill="#18212c"/>
+  <circle cx="48" cy="42" r="6" fill="#ff5f57"/>
+  <circle cx="68" cy="42" r="6" fill="#febc2e"/>
+  <circle cx="88" cy="42" r="6" fill="#28c840"/>
+  <text x="600" y="47" text-anchor="middle" fill="#9fb0c4" font-family="'Segoe UI','Microsoft YaHei',sans-serif" font-size="15" font-weight="600">CKK Git — 生成提交信息</text>
+
+  <g font-family="'Segoe UI','Microsoft YaHei',sans-serif">
+    <!-- 左侧 SCM 面板 -->
+    <rect x="40" y="86" width="328" height="628" rx="14" fill="#111923" stroke="#263445"/>
+    <text x="64" y="122" fill="#e7eef8" font-size="15" font-weight="600">源代码管理</text>
+    <text x="344" y="122" text-anchor="end" fill="#7f93aa" font-size="11">ckk-git</text>
+    <rect x="62" y="142" width="284" height="118" rx="9" fill="#0e151d" stroke="#3a5878"/>
+    <text x="78" y="170" fill="#e7eef8" font-size="13">feat(workspace): 支持按变更块暂存</text>
+    <text x="78" y="194" fill="#e7eef8" font-size="13">并展示暂存区差异预览</text>
+    <text x="78" y="224" fill="#7fb7ff" font-size="11">草稿 · 由 CKK Git 生成，可继续编辑</text>
+    <text x="78" y="246" fill="#6f839a" font-size="10">Claude Code · Sonnet · 已暂存改动</text>
+    <rect x="62" y="274" width="136" height="34" rx="7" fill="#2f6fed"/>
+    <text x="130" y="296" text-anchor="middle" fill="#ffffff" font-size="12" font-weight="600">提交已暂存</text>
+    <rect x="208" y="274" width="138" height="34" rx="7" fill="#1d2937" stroke="#324154"/>
+    <text x="277" y="296" text-anchor="middle" fill="#c7d4e3" font-size="12">生成提交信息</text>
+
+    <path d="M68 338 l5 5 5-5" fill="none" stroke="#8fa2b8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="86" y="348" fill="#e7eef8" font-size="13" font-weight="600">已暂存</text>
+    <rect x="62" y="362" width="284" height="38" rx="6" fill="#131c27"/>
+    <text x="76" y="386" fill="#dbe6f2" font-family="Consolas,monospace" font-size="11.5">src/git/data.ts</text>
+    <text x="300" y="386" text-anchor="end" fill="#57d38c" font-family="Consolas,monospace" font-size="10">+18</text>
+    <text x="334" y="386" text-anchor="end" fill="#ff7b72" font-family="Consolas,monospace" font-size="10">-4</text>
+    <rect x="62" y="404" width="284" height="38" rx="6" fill="#131c27"/>
+    <text x="76" y="428" fill="#dbe6f2" font-family="Consolas,monospace" font-size="11.5">src/webview/details.ts</text>
+    <text x="300" y="428" text-anchor="end" fill="#57d38c" font-family="Consolas,monospace" font-size="10">+42</text>
+    <text x="334" y="428" text-anchor="end" fill="#ff7b72" font-family="Consolas,monospace" font-size="10">-8</text>
+    <line x1="62" y1="468" x2="346" y2="468" stroke="#263241"/>
+    <text x="64" y="496" fill="#7f93aa" font-size="11">生成期间可点击取消</text>
+    <rect x="62" y="512" width="284" height="8" rx="4" fill="#1c2c40"/>
+    <rect x="62" y="512" width="176" height="8" rx="4" fill="#5aa0ff"/>
+    <text x="64" y="544" fill="#8fa2b8" font-size="11">正在分析已暂存的 2 个文件…</text>
+    <rect x="62" y="574" width="284" height="64" rx="9" fill="#121a23" stroke="#263445"/>
+    <text x="78" y="600" fill="#7f93aa" font-size="11">开关</text>
+    <text x="78" y="622" fill="#dbe6f2" font-size="12">ckkGit.commit.enabled</text>
+    <rect x="286" y="592" width="40" height="22" rx="11" fill="#2f6fed"/>
+    <circle cx="316" cy="603" r="8" fill="#ffffff"/>
+
+    <!-- 右侧弹窗 -->
+    <rect x="396" y="86" width="764" height="628" rx="16" fill="#121a23" stroke="#35475c" stroke-width="1.5"/>
+    <text x="428" y="128" fill="#e7eef8" font-size="18" font-weight="700">选择提交 Agent 与模型</text>
+    <text x="428" y="154" fill="#7f93aa" font-size="12">默认关闭 · 开启后才显示入口并读取本机 CLI 配置</text>
+    <rect x="1024" y="106" width="104" height="32" rx="8" fill="#1d2937" stroke="#324154"/>
+    <text x="1076" y="127" text-anchor="middle" fill="#c7d4e3" font-size="12">编辑提示词</text>
+
+    <!-- 左侧生成方式 -->
+    <rect x="424" y="184" width="188" height="420" rx="10" fill="#0f151d" stroke="#263445"/>
+    <text x="444" y="214" fill="#7f93aa" font-size="11">生成方式</text>
+    <rect x="436" y="228" width="164" height="48" rx="8" fill="#1c2c40" stroke="#355c8c"/>
+    <text x="454" y="258" fill="#eaf2fc" font-size="13" font-weight="600">本地 CLI</text>
+    <rect x="436" y="286" width="164" height="48" rx="8" fill="#131c27" stroke="#243141"/>
+    <text x="454" y="316" fill="#aebdd0" font-size="13">自定义 API</text>
+    <text x="444" y="372" fill="#7f93aa" font-size="11">当前生效</text>
+    <rect x="436" y="386" width="164" height="70" rx="8" fill="#17283f" stroke="#315a8e"/>
+    <text x="452" y="414" fill="#9fc8ff" font-size="12" font-weight="600">Claude Code</text>
+    <text x="452" y="436" fill="#8fa2b8" font-family="Consolas,monospace" font-size="11">Sonnet</text>
+    <text x="444" y="492" fill="#7f93aa" font-size="11">支持官方 CLI</text>
+    <text x="444" y="518" fill="#aebdd0" font-size="12">claude</text>
+    <text x="444" y="546" fill="#aebdd0" font-size="12">codex</text>
+    <text x="444" y="578" fill="#6f839a" font-size="11">未检测到时不会显示为可用</text>
+
+    <!-- Agent 列 -->
+    <rect x="632" y="184" width="236" height="420" rx="10" fill="#0f151d" stroke="#263445"/>
+    <text x="652" y="214" fill="#7f93aa" font-size="11">Agent</text>
+    <rect x="644" y="228" width="212" height="52" rx="8" fill="#1c2c40" stroke="#355c8c"/>
+    <circle cx="668" cy="254" r="12" fill="#2a3f5c"/>
+    <text x="668" y="259" text-anchor="middle" fill="#9fc8ff" font-size="12" font-weight="700">C</text>
+    <text x="690" y="259" fill="#eaf2fc" font-size="13" font-weight="600">Claude Code</text>
+    <path d="M834 251 l4 4 7-8" fill="none" stroke="#7fb7ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="644" y="290" width="212" height="52" rx="8" fill="#131c27" stroke="#243141"/>
+    <circle cx="668" cy="316" r="12" fill="#2d3a2f"/>
+    <text x="668" y="321" text-anchor="middle" fill="#8fe0b5" font-size="12" font-weight="700">C</text>
+    <text x="690" y="321" fill="#dbe6f2" font-size="13">Codex</text>
+    <rect x="644" y="360" width="212" height="32" rx="7" fill="#0e151d" stroke="#33465c"/>
+    <text x="658" y="381" fill="#6f839a" font-size="11">搜索渠道…</text>
+    <rect x="644" y="408" width="212" height="40" rx="7" fill="#17283f" stroke="#315a8e"/>
+    <text x="660" y="433" fill="#9fc8ff" font-size="12">Anthropic 官方</text>
+    <text x="838" y="433" text-anchor="end" fill="#7fb7ff" font-size="10">当前</text>
+    <rect x="644" y="456" width="212" height="40" rx="7" fill="#131c27" stroke="#243141"/>
+    <text x="660" y="481" fill="#aebdd0" font-size="12">团队代理渠道</text>
+
+    <!-- 模型列 -->
+    <rect x="888" y="184" width="240" height="420" rx="10" fill="#0f151d" stroke="#263445"/>
+    <text x="908" y="214" fill="#7f93aa" font-size="11">模型</text>
+    <rect x="900" y="228" width="216" height="44" rx="8" fill="#1c2c40" stroke="#355c8c"/>
+    <text x="916" y="255" fill="#eaf2fc" font-size="13" font-weight="600">Sonnet</text>
+    <text x="1098" y="255" text-anchor="end" fill="#7fb7ff" font-size="11">当前</text>
+    <rect x="900" y="282" width="216" height="44" rx="8" fill="#131c27" stroke="#243141"/>
+    <text x="916" y="309" fill="#dbe6f2" font-size="13">Opus</text>
+    <rect x="900" y="336" width="216" height="44" rx="8" fill="#131c27" stroke="#243141"/>
+    <text x="916" y="363" fill="#dbe6f2" font-size="13">Haiku</text>
+    <line x1="900" y1="402" x2="1116" y2="402" stroke="#263241"/>
+    <text x="908" y="432" fill="#7f93aa" font-size="11">模型列表来自本机 CLI 配置</text>
+    <text x="908" y="462" fill="#6f839a" font-size="11">点击模型后自动保存并生效</text>
+    <text x="908" y="488" fill="#6f839a" font-size="11">切换 Agent 会重置搜索与筛选</text>
+    <rect x="900" y="520" width="216" height="42" rx="8" fill="#2f6fed"/>
+    <text x="1008" y="546" text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">保存并启用</text>
+
+    <!-- 底部说明 -->
+    <line x1="424" y1="624" x2="1128" y2="624" stroke="#263241"/>
+    <text x="428" y="654" fill="#8fa2b8" font-size="12">生成结果只作为草稿，不会自动提交。API 密钥保存在 VS Code 安全存储中。</text>
+    <text x="428" y="680" fill="#6f839a" font-size="11">自定义 API 支持 OpenAI Chat Completions、OpenAI Responses 与 Anthropic Messages 格式。</text>
+  </g>
+</svg>
