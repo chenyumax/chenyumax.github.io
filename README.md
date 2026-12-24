@@ -16,7 +16,7 @@ VS Code 扩展 **CKK Git** 2.0.1 的独立说明网站，使用 Vue 3 + TypeScri
 
 ```text
 public/
-  ckk-git/                插件图标与 7 张界面示意 SVG
+  ckk-git/                插件图标与 7 张界面截图
 src/
   views/PluginDocsView.vue 文档页主体：首屏、流程、安装、能力展示、隐私、设置、FAQ
   components/plugin/      流程切换、图文展示、设置速查、问答
@@ -35,9 +35,9 @@ src/
 - 修改图文展示布局：编辑 `src/components/plugin/PluginShowcase.vue`。
 - 修改设置与快捷键表格：编辑 `src/components/plugin/PluginReference.vue`。
 - 修改问答折叠列表：编辑 `src/components/plugin/PluginFaq.vue`。
-- 替换界面配图：直接覆盖 `public/ckk-git/` 下的同名 SVG，或同步修改 `src/content/plugin.ts` 中的 `image` 字段。
+- 替换界面配图：直接覆盖 `public/ckk-git/` 下的同名 PNG，或同步修改 `src/content/plugin.ts` 中的 `image` 字段。
 
-配图是根据插件真实能力绘制的界面示意插图，不包含真实仓库数据。
+配图为使用插件真实页面与样式、在 VS Code Dark+ 配色下渲染的界面截图，使用示例数据，不包含真实仓库数据。
 
 ## 本地命令
 
